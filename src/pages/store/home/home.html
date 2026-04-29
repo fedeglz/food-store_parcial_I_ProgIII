@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Store</title>
+
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h1>Food Store</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Mis Pedidos</a>
+      <a href="/src/pages/store/cart/cart.html">Carrito</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <aside class="sidebar">
+      <h2>Categorías</h2>
+      <ul id="categories-container">
+      </ul>
+    </aside>
+
+    <section class="content">
+
+      <div class="search">
+        <h2>Buscar productos</h2>
+        <input type="text" id="search-input" placeholder="Buscar productos..." />
+        <button id="search-btn">Buscar</button>
+      </div>
+
+      <div class="products" id="products-container">
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="./home.ts"></script>
+
+</body>
+</html>

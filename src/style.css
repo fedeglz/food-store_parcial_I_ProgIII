@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #ff5c3a;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  padding: 15px;
+  background: #eee;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.search {
+  margin-bottom: 20px;
+}
+
+#products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.product-card .info {
+  padding: 10px;
+  flex-grow: 1;
+}
+
+.product-card button {
+  width: 100%;
+  background: #ff5c3a;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.product-card button:hover {
+  background: #e14a2d;
+}
+
+.cart-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cart-card {
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background: white;
+}
+
+.btn-delete {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.cart-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.cart-actions button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+#clear-cart {
+  background: gray;
+  color: white;
+}
+
+#checkout {
+  background: green;
+  color: white;
+}
+
+.counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.counter button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.counter .qty {
+  font-weight: bold;
+}
